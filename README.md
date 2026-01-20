@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm Dilan Bosire
 
-<!--
-**bosiredilan/bosiredilan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+🔭 Working on data analysis & ML projects in Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Learning advanced ML & data visualization
+
+👯 Open to collaborating on data science projects
+
+💬 Ask me about Python, SQL, Tableau
+
+📫 Reach me at: [your email]
+
+😄 Pronouns: He/Him
+
+⚡ Fun fact: I love turning messy datasets into insights
+
