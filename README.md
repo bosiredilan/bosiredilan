@@ -9,7 +9,7 @@
 
 💬 Ask me about Python, SQL, PowerBI
 
-📫 Reach me at: [bosiredilan@gmail.com]
+📫 Reach me at: [bosiredilan54@gmail.com]
 
 😄 Pronouns: He/Him
 
